@@ -3,7 +3,7 @@ sources:
   S1:
     name: "人の判断を切り出すAgent Skillsの設計"
     version: "9.0.0"
-    url: "https://app.notion.com/p/3eaf2fd6925e8102b86fee3b6b3dd5a3"
+    url: "https://github.com/takechi-labs/jayt-knowledgebase-shared/blob/main/deliverable/人の判断を切り出すAgent%20Skillsの設計.md"
     checked: "2026-12-26"
 ---
 

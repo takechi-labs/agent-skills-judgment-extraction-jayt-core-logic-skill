@@ -2,7 +2,7 @@
 sources:
   S1:
     name: "AgentスキルのOS非依存の実装の仕方"
-    url: "https://app.notion.com/p/42df2fd6925e8147a3f3c3d77842b067"
+    url: "https://github.com/takechi-labs/jayt-knowledgebase-shared/blob/main/deliverable/AgentスキルのOS非依存の実装の仕方.md"
     checked: "2026-12-06"
 ---
 
